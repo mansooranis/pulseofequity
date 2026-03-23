@@ -1,0 +1,2197 @@
+{
+  "version": "2.9",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "AKkBX",
+      "x": 0,
+      "y": 0,
+      "name": "Pulse of Equity - Landing Page",
+      "width": 1440,
+      "fill": "#F9F6F2",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "SKDy2",
+          "name": "Navbar",
+          "width": "fill_container",
+          "height": 72,
+          "fill": "#1D2E6B",
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "hFNqp",
+              "name": "Logo",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "0LlnG",
+                  "name": "heartIcon",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 135,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#E8547A",
+                        "position": 0
+                      },
+                      {
+                        "color": "#9B6CB5",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "width": 32,
+                  "height": 32
+                },
+                {
+                  "type": "text",
+                  "id": "yGCar",
+                  "name": "logoText",
+                  "fill": "#FFFFFF",
+                  "content": "PULSE OF EQUITY",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "700",
+                  "letterSpacing": 2
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TzWnW",
+              "name": "NavLinks",
+              "gap": 40,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "6j9mP",
+                  "name": "link1",
+                  "opacity": 0.85,
+                  "fill": "#FFFFFF",
+                  "content": "Why It Matters",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "vsBRI",
+                  "name": "link2",
+                  "opacity": 0.85,
+                  "fill": "#FFFFFF",
+                  "content": "Symptoms",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "yLf5J",
+                  "name": "link3",
+                  "opacity": 0.85,
+                  "fill": "#FFFFFF",
+                  "content": "Take Action",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "text",
+                  "id": "VHRoV",
+                  "name": "link4",
+                  "opacity": 0.85,
+                  "fill": "#FFFFFF",
+                  "content": "Resources",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "500"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HMfA3",
+              "name": "ctaNav",
+              "fill": "#E8547A",
+              "cornerRadius": 16,
+              "padding": [
+                12,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "3ShIt",
+                  "name": "ctaNavText",
+                  "fill": "#FFFFFF",
+                  "content": "Get Involved",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "700"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "U1bYI",
+          "name": "Hero",
+          "clip": true,
+          "width": "fill_container",
+          "height": 727,
+          "fill": "#1D2E6B",
+          "gap": 60,
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "f56pc",
+              "name": "HeroLeft",
+              "width": 611,
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                80,
+                0
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "rWm9u",
+                  "name": "Badge",
+                  "fill": "#E8547A33",
+                  "cornerRadius": 100,
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "u6Ris",
+                      "name": "badgeDot",
+                      "fill": "#E8547A",
+                      "width": 8,
+                      "height": 8
+                    },
+                    {
+                      "type": "text",
+                      "id": "1XUR2",
+                      "name": "badgeText",
+                      "fill": "#E8547A",
+                      "content": "Women's Heart & Stroke Awareness",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600",
+                      "letterSpacing": 0.5
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Fpola",
+                  "name": "HeroTitle",
+                  "fill": "#FFFFFF",
+                  "content": "Your Heart.\nYour Story.\nYour Power.",
+                  "lineHeight": 1.05,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 80,
+                  "fontWeight": "800",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "3iIBq",
+                  "name": "HeroSub",
+                  "opacity": 0.8,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 474,
+                  "content": "Heart disease is the #1 cause of premature death in women in Canada — yet most women don't know their unique risks. It's time to change that.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "qDqhB",
+                  "name": "HeroButtons",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Q9WO5",
+                      "name": "btnPrimary",
+                      "fill": "#E8547A",
+                      "cornerRadius": 16,
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "FZ370",
+                          "name": "btnPrimaryText",
+                          "fill": "#FFFFFF",
+                          "content": "Empower Yourself",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0ewXb",
+                      "name": "btnSecondary",
+                      "fill": "#FFFFFF1A",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#FFFFFF66"
+                      },
+                      "padding": [
+                        16,
+                        32
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "EawMb",
+                          "name": "btnSecondaryText",
+                          "fill": "#FFFFFF",
+                          "content": "Learn the Signs",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "ellipse",
+              "id": "lTFxG",
+              "layoutPosition": "absolute",
+              "x": 680,
+              "y": 520,
+              "name": "decCircle3",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "radial",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "width": 1,
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#4BB8C830",
+                    "position": 0
+                  },
+                  {
+                    "color": "#4BB8C800",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 200,
+              "height": 200
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GPpH0",
+          "name": "StatsSection",
+          "width": "fill_container",
+          "height": 180,
+          "fill": "#E8547A",
+          "padding": [
+            0,
+            80
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "tKWUU",
+              "name": "stat1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "AkcI8",
+                  "name": "stat1Num",
+                  "fill": "#FFFFFF",
+                  "content": "#1",
+                  "fontFamily": "Inter",
+                  "fontSize": 52,
+                  "fontWeight": "800",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "2Ir6b",
+                  "name": "stat1Label",
+                  "opacity": 0.9,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 220,
+                  "content": "Cause of premature death\nin women in Canada",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "c5mVe",
+              "name": "div1",
+              "fill": "#FFFFFF33",
+              "width": 1,
+              "height": 80
+            },
+            {
+              "type": "frame",
+              "id": "UsTup",
+              "name": "stat2",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "OezlQ",
+                  "name": "stat2Num",
+                  "fill": "#FFFFFF",
+                  "content": "2/3",
+                  "fontFamily": "Inter",
+                  "fontSize": 52,
+                  "fontWeight": "800",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "3w077",
+                  "name": "stat2Label",
+                  "opacity": 0.9,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 220,
+                  "content": "Of heart research has\nfocused only on men",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "lqOpd",
+              "name": "div2",
+              "fill": "#FFFFFF33",
+              "width": 1,
+              "height": 80
+            },
+            {
+              "type": "frame",
+              "id": "59igW",
+              "name": "stat3",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fRfiL",
+                  "name": "stat3Num",
+                  "fill": "#FFFFFF",
+                  "content": "1/2",
+                  "fontFamily": "Inter",
+                  "fontSize": 52,
+                  "fontWeight": "800",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "qgFjI",
+                  "name": "stat3Label",
+                  "opacity": 0.9,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 220,
+                  "content": "Of women's heart attacks\ngo unrecognized",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "GPXiX",
+              "name": "div3",
+              "fill": "#FFFFFF33",
+              "width": 1,
+              "height": 80
+            },
+            {
+              "type": "frame",
+              "id": "MWC0M",
+              "name": "stat4",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8CMBs",
+                  "name": "stat4Num",
+                  "fill": "#FFFFFF",
+                  "content": "∞",
+                  "fontFamily": "Inter",
+                  "fontSize": 52,
+                  "fontWeight": "800",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "eCCJd",
+                  "name": "stat4Label",
+                  "opacity": 0.9,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 220,
+                  "content": "Gaps in research, diagnosis\nand care persist today",
+                  "lineHeight": 1.5,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZD0RQ",
+          "name": "SymptomsSection",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "#F9F6F2",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "L5qYQ",
+              "name": "SympRight",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 48,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "N2aAV",
+                  "name": "sympTag",
+                  "fill": "#4BB8C820",
+                  "cornerRadius": 100,
+                  "gap": 8,
+                  "padding": [
+                    6,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "BoBPF",
+                      "name": "sympTagText",
+                      "fill": "#4BB8C8",
+                      "content": "Empower Yourself",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "700",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "G4yj5",
+                  "name": "sympTitle",
+                  "fill": "#1D2E6B",
+                  "textGrowth": "fixed-width",
+                  "width": 700,
+                  "content": "Know the Signs\nUnique to Women",
+                  "lineHeight": 1.1,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 48,
+                  "fontWeight": "800",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "fskfu",
+                  "name": "sympDesc",
+                  "opacity": 0.7,
+                  "fill": "#1D2E6B",
+                  "textGrowth": "fixed-width",
+                  "width": 620,
+                  "content": "Women's heart attacks don't always look like what you see in movies. Stay alert for these often-missed symptoms:",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 17,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "zmiQf",
+                  "name": "SympGrid",
+                  "width": "fill_container",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1r1eA",
+                      "name": "symp1",
+                      "width": "fill_container",
+                      "height": 176,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 20,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#E8E4DF"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        28,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "x5Or2",
+                          "name": "symp1Icon",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#E8547A1A",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "MOmvz",
+                              "name": "symp1Ic",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "zap",
+                              "iconFontFamily": "lucide",
+                              "fill": "#E8547A"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xumfS",
+                          "name": "symp1Text",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ha0gE",
+                              "name": "symp1T",
+                              "fill": "#1D2E6B",
+                              "content": "Fatigue & Nausea",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "GaaOO",
+                              "name": "symp1D",
+                              "opacity": 0.6,
+                              "fill": "#1D2E6B",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Unusual tiredness or stomach upset before or during",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SwvNV",
+                      "name": "symp2",
+                      "width": "fill_container",
+                      "height": 176,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 20,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#E8E4DF"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        28,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZuDSe",
+                          "name": "symp2Icon",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#9B6CB51A",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "T6lWT",
+                              "name": "symp2Ic",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "wind",
+                              "iconFontFamily": "lucide",
+                              "fill": "#9B6CB5"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "wGtoC",
+                          "name": "symp2Text",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "kEU75",
+                              "name": "symp2T",
+                              "fill": "#1D2E6B",
+                              "content": "Jaw, Neck or Back Pain",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "kcfqR",
+                              "name": "symp2D",
+                              "opacity": 0.6,
+                              "fill": "#1D2E6B",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Pain spreading beyond the chest — often dismissed",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ALmIg",
+                      "name": "symp3",
+                      "width": "fill_container",
+                      "height": 176,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 20,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1,
+                        "fill": "#E8E4DF"
+                      },
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": [
+                        28,
+                        24
+                      ],
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "2l6SO",
+                          "name": "symp3Icon",
+                          "width": 36,
+                          "height": 36,
+                          "fill": "#4BB8C81A",
+                          "cornerRadius": 8,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "vk9qa",
+                              "name": "symp3Ic",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "activity",
+                              "iconFontFamily": "lucide",
+                              "fill": "#4BB8C8"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qKeGW",
+                          "name": "symp3Text",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "OUW04",
+                              "name": "symp3T",
+                              "fill": "#1D2E6B",
+                              "content": "Shortness of Breath",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "700"
+                            },
+                            {
+                              "type": "text",
+                              "id": "4H37X",
+                              "name": "symp3D",
+                              "opacity": 0.6,
+                              "fill": "#1D2E6B",
+                              "textGrowth": "fixed-width",
+                              "width": "fill_container",
+                              "content": "Breathlessness even without physical exertion",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j2IaK",
+          "name": "ActionSection",
+          "width": "fill_container",
+          "fill": "#1D2E6B",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "4WLiX",
+              "name": "actHeader",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "G4S0c",
+                  "name": "actTag",
+                  "fill": "#4BB8C820",
+                  "cornerRadius": 100,
+                  "padding": [
+                    6,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "6XPgh",
+                      "name": "actTagText",
+                      "fill": "#4BB8C8",
+                      "content": "TAKE ACTION",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "WCrzd",
+                  "name": "actTitle",
+                  "fill": "#FFFFFF",
+                  "content": "What You Can Do Today",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 48,
+                  "fontWeight": "800",
+                  "letterSpacing": -1
+                },
+                {
+                  "type": "text",
+                  "id": "XoQZl",
+                  "name": "actSub",
+                  "opacity": 0.65,
+                  "fill": "#FFFFFF",
+                  "textGrowth": "fixed-width",
+                  "width": 680,
+                  "content": "Small steps, bold impact. Every action you take helps protect your heart and the hearts of women around you.",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Jtzli",
+              "name": "CardsRow",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "6WUGl",
+                  "name": "card1",
+                  "width": "fill_container",
+                  "height": 328,
+                  "fill": "#FFFFFF0D",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FFFFFF12"
+                  },
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZsyND",
+                      "name": "c1Num",
+                      "fill": "#4BB8C8",
+                      "content": "01",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gZHOo",
+                      "name": "c1Icon",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#4BB8C820",
+                      "cornerRadius": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "NdxKm",
+                          "name": "c1Ic",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "heart",
+                          "iconFontFamily": "lucide",
+                          "fill": "#4BB8C8"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "LHSdZ",
+                      "name": "c1Title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Heart-Healthy\nHabits",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "NV6w9",
+                      "name": "c1Desc",
+                      "opacity": 0.65,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "30 mins of daily walking, more fruits & veggies, less salt, and quit smoking to cut your risk in half.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jZYi2",
+                  "name": "card2",
+                  "width": "fill_container",
+                  "height": 328,
+                  "fill": "#FFFFFF0D",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FFFFFF12"
+                  },
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "VyBoT",
+                      "name": "c2Num",
+                      "fill": "#E8547A",
+                      "content": "02",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "XF4vc",
+                      "name": "c2Icon",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#E8547A20",
+                      "cornerRadius": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "eFVxa",
+                          "name": "c2Ic",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "clipboard-list",
+                          "iconFontFamily": "lucide",
+                          "fill": "#E8547A"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "JHCVO",
+                      "name": "c2Title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Prepare for\nYour Appointment",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6qLGP",
+                      "name": "c2Desc",
+                      "opacity": 0.65,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Jot down symptoms, medications & questions. Bring a trusted friend. Insist on a full heart check tailored to women's risks.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CXNlF",
+                  "name": "card3",
+                  "width": "fill_container",
+                  "height": 328,
+                  "fill": "#FFFFFF0D",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FFFFFF12"
+                  },
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zKH3M",
+                      "name": "c3Num",
+                      "fill": "#9B6CB5",
+                      "content": "03",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RPXzG",
+                      "name": "c3Icon",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#9B6CB520",
+                      "cornerRadius": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "cheFO",
+                          "name": "c3Ic",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "users",
+                          "iconFontFamily": "lucide",
+                          "fill": "#9B6CB5"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "0Tfw7",
+                      "name": "c3Title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Be an Ally\n& Advocate",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RkL7q",
+                      "name": "c3Desc",
+                      "opacity": 0.65,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Spread the word, challenge the myth that heart disease is just for men, and push for more women in medical trials.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "5k0QC",
+                  "name": "card4",
+                  "width": "fill_container",
+                  "height": 328,
+                  "fill": "#FFFFFF0D",
+                  "cornerRadius": 24,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#FFFFFF12"
+                  },
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": [
+                    32,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YfWNY",
+                      "name": "c4Num",
+                      "fill": "#E8547A",
+                      "content": "04",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4It3E",
+                      "name": "c4Icon",
+                      "width": 48,
+                      "height": 48,
+                      "fill": "#E8547A20",
+                      "cornerRadius": 12,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "jAda8",
+                          "name": "c4Ic",
+                          "width": 22,
+                          "height": 22,
+                          "iconFontName": "shield-check",
+                          "iconFontFamily": "lucide",
+                          "fill": "#E8547A"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "8UWm0",
+                      "name": "c4Title",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Recognize\nYour Risks",
+                      "lineHeight": 1.2,
+                      "fontFamily": "Inter",
+                      "fontSize": 22,
+                      "fontWeight": "800"
+                    },
+                    {
+                      "type": "text",
+                      "id": "RMOid",
+                      "name": "c4Desc",
+                      "opacity": 0.65,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Diabetes, high blood pressure, and smoking hit women harder. Check your risks yearly and adapt with movement and balanced meals.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JIVgr",
+          "name": "MissionSection",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "layout": "vertical",
+          "gap": 56,
+          "padding": 80,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wsqsu",
+              "name": "MissionLeft",
+              "width": "fill_container",
+              "gap": 60,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "XQ9Hr",
+                  "name": "wRightCol",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "LvmD8",
+                      "name": "leftCol",
+                      "width": "fill_container",
+                      "height": 322,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z1R0V",
+                          "name": "mTag",
+                          "fill": "#9B6CB520",
+                          "cornerRadius": 100,
+                          "padding": [
+                            6,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GDA2C",
+                              "name": "mTagText",
+                              "fill": "#9B6CB5",
+                              "content": "OUR MISSION",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "700",
+                              "letterSpacing": 2
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "FHALh",
+                          "name": "mTitle",
+                          "fill": "#1D2E6B",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Transforming Women's\nHeart Health",
+                          "lineHeight": 1.1,
+                          "fontFamily": "Inter",
+                          "fontSize": 44,
+                          "fontWeight": "800",
+                          "letterSpacing": -1
+                        },
+                        {
+                          "type": "text",
+                          "id": "QvHcX",
+                          "name": "mDesc",
+                          "opacity": 0.7,
+                          "fill": "#1D2E6B",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Pulse of Equity tackles systemic barriers like biased research and outdated guidelines. We empower students and allies to spot unique risks, advocate boldly, and build an equitable care system.",
+                          "lineHeight": 1.65,
+                          "fontFamily": "Inter",
+                          "fontSize": 17,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "gEsa6",
+                          "name": "askBox",
+                          "width": "fill_container",
+                          "fill": "#F9F6F2",
+                          "cornerRadius": 20,
+                          "gap": 20,
+                          "padding": [
+                            24,
+                            28
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "khOgG",
+                              "name": "askIcon",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "#E8547A1A",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "OZrv7",
+                                  "name": "askIc",
+                                  "width": 22,
+                                  "height": 22,
+                                  "iconFontName": "message-circle",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#E8547A"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "vKBH8",
+                              "name": "askText",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "3Fkuw",
+                                  "name": "askQ",
+                                  "fill": "#1D2E6B",
+                                  "content": "Ask Your Doctor",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 18,
+                                  "fontWeight": "800"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Z6N4r",
+                                  "name": "askSub",
+                                  "opacity": 0.6,
+                                  "fill": "#1D2E6B",
+                                  "textGrowth": "fixed-width",
+                                  "width": 734,
+                                  "content": "Always ask if your symptoms could be heart-related. Don't let them be dismissed.",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6b1az",
+                      "name": "missionRight",
+                      "width": "fill_container",
+                      "height": 331,
+                      "layout": "vertical",
+                      "gap": 24,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "I8woE",
+                          "name": "fact1",
+                          "width": "fill_container",
+                          "fill": "#F9F6F2",
+                          "cornerRadius": 20,
+                          "gap": 20,
+                          "padding": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "T0Zp2",
+                              "name": "fact1Ic",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "#E8547A1A",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "C2JNQ",
+                                  "name": "fact1IcI",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "trending-up",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#E8547A"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DXZ1X",
+                              "name": "fact1Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "xryuD",
+                                  "name": "fact1T",
+                                  "fill": "#1D2E6B",
+                                  "content": "Biased Research",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "grv4n",
+                                  "name": "fact1D",
+                                  "opacity": 0.6,
+                                  "fill": "#1D2E6B",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "2/3 of all clinical research has focused on men",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ixr0a",
+                          "name": "fact2",
+                          "width": "fill_container",
+                          "fill": "#F9F6F2",
+                          "cornerRadius": 20,
+                          "gap": 20,
+                          "padding": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "ND7XH",
+                              "name": "fact2Ic",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "#9B6CB51A",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "OINIM",
+                                  "name": "fact2IcI",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "triangle-alert",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#9B6CB5"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "qOp9z",
+                              "name": "fact2Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "YFiME",
+                                  "name": "fact2T",
+                                  "fill": "#1D2E6B",
+                                  "content": "Missed Diagnoses",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "n0EjQ",
+                                  "name": "fact2D",
+                                  "opacity": 0.6,
+                                  "fill": "#1D2E6B",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "1 in 2 women have their heart attack symptoms go unrecognized",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tI8qL",
+                          "name": "fact3",
+                          "width": "fill_container",
+                          "fill": "#F9F6F2",
+                          "cornerRadius": 20,
+                          "gap": 20,
+                          "padding": 24,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "bgOE2",
+                              "name": "fact3Ic",
+                              "width": 44,
+                              "height": 44,
+                              "fill": "#4BB8C81A",
+                              "cornerRadius": 12,
+                              "justifyContent": "center",
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "vGlP4",
+                                  "name": "fact3IcI",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "columns-2",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#4BB8C8"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "8bn2T",
+                              "name": "fact3Text",
+                              "width": "fill_container",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "JXhoG",
+                                  "name": "fact3T",
+                                  "fill": "#1D2E6B",
+                                  "content": "Inequitable Care",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 15,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "eyT8p",
+                                  "name": "fact3D",
+                                  "opacity": 0.6,
+                                  "fill": "#1D2E6B",
+                                  "textGrowth": "fixed-width",
+                                  "width": "fill_container",
+                                  "content": "Systemic gaps in treatment continue to harm women's health outcomes",
+                                  "lineHeight": 1.5,
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Bb1AH",
+          "name": "CTASection",
+          "clip": true,
+          "width": "fill_container",
+          "fill": "#F9F6F2",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            100,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "EX5x5",
+              "name": "CTACard",
+              "clip": true,
+              "width": "fill_container",
+              "height": 500,
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 135,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E8547A",
+                    "position": 0
+                  },
+                  {
+                    "color": "#9B6CB5",
+                    "position": 0.5
+                  },
+                  {
+                    "color": "#1D2E6B",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 28,
+              "padding": [
+                80,
+                0,
+                80,
+                80
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "X99Vo",
+                  "name": "ctaTextCol",
+                  "width": 612,
+                  "height": "fill_container",
+                  "layout": "vertical",
+                  "gap": 32,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uwitl",
+                      "name": "ctaTitle",
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Your Heart Deserves\nEquitable Care",
+                      "lineHeight": 1.1,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 56,
+                      "fontWeight": "800",
+                      "letterSpacing": -1.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "okNL8",
+                      "name": "ctaDesc",
+                      "opacity": 0.85,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Gender gaps in diagnosis, treatment and research are hurting women. Together, we can change that. Join the movement.",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YQ3qq",
+                      "name": "ctaBtns",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "S9FBq",
+                          "name": "ctaB1",
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 16,
+                          "padding": [
+                            18,
+                            40
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "DR54B",
+                              "name": "ctaB1T",
+                              "fill": "#1D2E6B",
+                              "content": "Fill Out Our Feedback Form",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "700"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "IaeUi",
+                          "name": "ctaB2",
+                          "fill": "#FFFFFF20",
+                          "cornerRadius": 16,
+                          "stroke": {
+                            "align": "inside",
+                            "thickness": 1.5,
+                            "fill": "#FFFFFF60"
+                          },
+                          "padding": [
+                            18,
+                            40
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "mW3G3",
+                              "name": "ctaB2T",
+                              "fill": "#FFFFFF",
+                              "content": "Follow @pulseofequity",
+                              "fontFamily": "Inter",
+                              "fontSize": 16,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OgU6o",
+                  "layoutPosition": "absolute",
+                  "x": 703,
+                  "y": 0,
+                  "name": "ctaImgF",
+                  "width": 577,
+                  "height": 500,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "./images/39623-removebg-preview.png",
+                    "mode": "fit"
+                  },
+                  "cornerRadius": [
+                    0,
+                    28,
+                    28,
+                    0
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "jgsuX",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#0F1B42",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            60,
+            80,
+            40,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "kk311",
+              "name": "footerTop",
+              "width": "fill_container",
+              "gap": 40,
+              "justifyContent": "space_between",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "bwlBL",
+                  "name": "footerBrand",
+                  "width": 360,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "zKFjw",
+                      "name": "footerLogo",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "kHKdR",
+                          "name": "footerLogoHeart",
+                          "fill": {
+                            "type": "gradient",
+                            "gradientType": "linear",
+                            "enabled": true,
+                            "rotation": 135,
+                            "size": {
+                              "height": 1
+                            },
+                            "colors": [
+                              {
+                                "color": "#E8547A",
+                                "position": 0
+                              },
+                              {
+                                "color": "#9B6CB5",
+                                "position": 1
+                              }
+                            ]
+                          },
+                          "width": 28,
+                          "height": 28
+                        },
+                        {
+                          "type": "text",
+                          "id": "IZxtO",
+                          "name": "footerLogoText",
+                          "fill": "#FFFFFF",
+                          "content": "PULSE OF EQUITY",
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "700",
+                          "letterSpacing": 1.5
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "3PrNG",
+                      "name": "footerTagline",
+                      "opacity": 0.55,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 320,
+                      "content": "Women's Heart & Stroke Awareness\nGender Gaps in Diagnosis, Treatment, and Research",
+                      "lineHeight": 1.65,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1up02",
+                      "name": "footerSocials",
+                      "gap": 12,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yRAWl",
+                          "name": "instaBtn",
+                          "fill": "#FFFFFF15",
+                          "cornerRadius": 100,
+                          "gap": 8,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "a1nnw",
+                              "name": "instaIc",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "instagram",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            },
+                            {
+                              "type": "text",
+                              "id": "nMO92",
+                              "name": "instaT",
+                              "opacity": 0.8,
+                              "fill": "#FFFFFF",
+                              "content": "@pulseofequity",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "ZL3By",
+                          "name": "fbBtn",
+                          "fill": "#FFFFFF15",
+                          "cornerRadius": 100,
+                          "gap": 8,
+                          "padding": [
+                            8,
+                            16
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "RmOmh",
+                              "name": "fbIc",
+                              "width": 14,
+                              "height": 14,
+                              "iconFontName": "facebook",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            },
+                            {
+                              "type": "text",
+                              "id": "cIVKY",
+                              "name": "fbT",
+                              "opacity": 0.8,
+                              "fill": "#FFFFFF",
+                              "content": "@pulseofequity",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YnoT5",
+                  "name": "footerLinks",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qMhuO",
+                      "name": "flTitle",
+                      "fill": "#4BB8C8",
+                      "content": "QUICK LINKS",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "FeJy2",
+                      "name": "fl1",
+                      "opacity": 0.6,
+                      "fill": "#FFFFFF",
+                      "content": "Why Women's Heart Health",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oMKCF",
+                      "name": "fl2",
+                      "opacity": 0.6,
+                      "fill": "#FFFFFF",
+                      "content": "Know Your Symptoms",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "JOzYO",
+                      "name": "fl3",
+                      "opacity": 0.6,
+                      "fill": "#FFFFFF",
+                      "content": "Take Action Today",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "176G6",
+                      "name": "fl4",
+                      "opacity": 0.6,
+                      "fill": "#FFFFFF",
+                      "content": "Our Mission",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8rtnF",
+                  "name": "footerFeedback",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gC2lO",
+                      "name": "ffTitle",
+                      "fill": "#E8547A",
+                      "content": "FEEDBACK",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "700",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "DoopP",
+                      "name": "ffDesc",
+                      "opacity": 0.6,
+                      "fill": "#FFFFFF",
+                      "textGrowth": "fixed-width",
+                      "width": 240,
+                      "content": "Scan the QR code or click below\nto share your feedback with us.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ahQnI",
+                      "name": "ffLink",
+                      "fill": "#E8547A",
+                      "cornerRadius": 16,
+                      "padding": [
+                        10,
+                        20
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "C9GR7",
+                          "name": "ffLinkT",
+                          "fill": "#FFFFFF",
+                          "content": "Open Feedback Form",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "h8J9r",
+              "name": "footerDivider",
+              "fill": "#FFFFFF15",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "OtWsl",
+              "name": "footerBottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "v7tz3",
+                  "name": "copyright",
+                  "opacity": 0.4,
+                  "fill": "#FFFFFF",
+                  "content": "© 2026 Pulse of Equity. Womens Heart & Stroke Awareness.",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "ewz44",
+                  "name": "madeWith",
+                  "opacity": 0.4,
+                  "fill": "#FFFFFF",
+                  "content": "Gender equity in healthcare starts with awareness.",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
